@@ -1,0 +1,17 @@
+# Secrets & Personal Data
+llm_key.txt
+gemini_key.txt
+time_tracker.db
+tweets/
+
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.pyc
+
+# PyInstaller Build Artifacts
+build/
+dist/
+*.spec
+*.exe
+.env

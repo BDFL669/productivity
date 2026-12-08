@@ -1,0 +1,3641 @@
+2026-12-04 11:36:59,242 INFO Tracking thread started
+2026-12-04 11:36:59,428 INFO Dashboard running at http://localhost:8765
+2026-12-04 11:45:50,792 INFO Tracking thread stopped
+2026-12-04 11:46:29,862 INFO Tracking thread started
+2026-12-04 11:46:29,979 INFO Dashboard running at http://localhost:8765
+2026-12-04 12:01:17,712 INFO Tracking thread stopped
+2026-12-04 12:01:23,784 INFO Tracking thread started
+2026-12-04 12:01:23,876 INFO Dashboard running at http://localhost:8765
+2026-12-04 12:09:04,193 INFO Tracking thread stopped
+2026-12-04 12:11:38,620 INFO Tracking thread started
+2026-12-04 12:11:38,936 INFO Dashboard running at http://localhost:8765
+2026-12-04 12:25:03,246 INFO Tracking thread stopped
+2026-12-04 12:26:44,543 INFO Tracking thread started
+2026-12-04 12:26:44,691 INFO Dashboard running at http://localhost:8765
+2026-12-04 12:36:17,019 INFO Tracking thread stopped
+2026-12-04 12:36:26,097 INFO Tracking thread started
+2026-12-04 12:36:26,158 INFO Dashboard running at http://localhost:8765
+2026-12-04 12:38:20,785 INFO Tracking thread stopped
+2026-12-04 12:43:55,015 INFO Tracking thread started
+2026-12-04 12:43:55,159 INFO Dashboard running at http://localhost:8765
+2026-12-04 13:29:41,199 INFO Tracking thread started
+2026-12-04 13:29:41,423 INFO Dashboard running at http://localhost:8765
+2026-12-04 13:29:59,659 INFO Tracking thread stopped
+2026-12-04 13:30:18,516 INFO Tracking thread started
+2026-12-04 13:30:18,551 INFO Dashboard running at http://localhost:8765
+2026-12-04 16:00:54,412 INFO Tracking thread stopped
+2026-12-04 17:15:21,534 INFO Tracking thread started
+2026-12-04 17:15:21,695 INFO Dashboard running at http://localhost:8765
+2026-12-04 22:13:06,120 ERROR An error occurred in the main loop
+Traceback (most recent call last):
+  File "C:\Users\USER\desktop\productivity\.venv\Lib\site-packages\pystray\_win32.py", line 147, in _mainloop
+    r = win32.GetMessage(lpmsg, None, 0, 0)
+KeyboardInterrupt
+2026-12-05 05:38:10,515 INFO Tracking thread started
+2026-12-05 05:38:10,737 INFO Dashboard running at http://localhost:8765
+2026-12-05 06:42:43,098 INFO Tracking thread stopped
+2026-12-05 07:27:57,158 INFO Tracking thread started
+2026-12-05 07:27:57,226 INFO Dashboard running at http://localhost:8765
+2026-12-06 19:29:05,017 INFO Tracking thread stopped
+2026-12-06 20:02:56,336 INFO Tracking thread started
+2026-12-06 20:02:56,624 INFO Dashboard running at http://localhost:8765
+2026-12-07 06:58:54,180 INFO Tracking thread started
+2026-12-07 06:58:54,496 INFO Dashboard running at http://localhost:8765
+2026-12-07 08:52:22,962 INFO Tracking thread stopped
+2026-12-07 08:55:43,968 INFO Tracking thread started
+2026-12-07 08:55:44,135 INFO Dashboard running at http://localhost:8765
+2026-12-07 09:10:22,284 INFO Tracking thread stopped
+2026-12-07 09:30:19,576 INFO Tracking thread started
+2026-12-07 09:30:19,724 INFO Dashboard running at http://localhost:8765
+2026-12-07 09:34:44,262 ERROR Dashboard POST failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1354, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 268, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 175, in generate_today
+    api_key = load_api_key()
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 31, in load_api_key
+    with open(KEY_FILE, encoding="utf-8") as f:
+              ^^^^^^^^
+NameError: name 'KEY_FILE' is not defined
+2026-12-07 09:34:50,448 ERROR Dashboard POST failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1354, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 268, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 175, in generate_today
+    api_key = load_api_key()
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 31, in load_api_key
+    with open(KEY_FILE, encoding="utf-8") as f:
+              ^^^^^^^^
+NameError: name 'KEY_FILE' is not defined
+2026-12-07 09:35:26,934 ERROR Dashboard POST failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1354, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 268, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 175, in generate_today
+    api_key = load_api_key()
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 31, in load_api_key
+    with open(KEY_FILE, encoding="utf-8") as f:
+              ^^^^^^^^
+NameError: name 'KEY_FILE' is not defined
+2026-12-07 09:35:32,623 ERROR Dashboard POST failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1354, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 268, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 175, in generate_today
+    api_key = load_api_key()
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 31, in load_api_key
+    with open(KEY_FILE, encoding="utf-8") as f:
+              ^^^^^^^^
+NameError: name 'KEY_FILE' is not defined
+2026-12-07 09:40:19,507 INFO Tracking thread stopped
+2026-12-07 09:40:28,567 INFO Tracking thread started
+2026-12-07 09:40:28,627 INFO Dashboard running at http://localhost:8765
+2026-12-07 09:40:53,424 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1358, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 268, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 179, in generate_today
+    api_key = load_api_key()
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 31, in load_api_key
+    with open(KEY_FILE, encoding="utf-8") as f:
+              ^^^^^^^^
+NameError: name 'KEY_FILE' is not defined
+2026-12-07 09:41:03,886 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1358, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 268, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 179, in generate_today
+    api_key = load_api_key()
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 31, in load_api_key
+    with open(KEY_FILE, encoding="utf-8") as f:
+              ^^^^^^^^
+NameError: name 'KEY_FILE' is not defined
+2026-12-07 09:45:55,959 INFO Tracking thread stopped
+2026-12-07 09:46:07,034 INFO Tracking thread started
+2026-12-07 09:46:07,135 INFO Dashboard running at http://localhost:8765
+2026-12-07 09:46:25,767 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 111, in ask_gemini
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1358, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 268, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 186, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 115, in ask_gemini
+    raise RuntimeError(f"Gemini returned HTTP {e.code}: {detail}")
+RuntimeError: Gemini returned HTTP 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains an invalid argument.",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+
+2026-12-07 09:48:15,513 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 111, in ask_gemini
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1358, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 268, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 186, in generate_today
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 115, in ask_gemini
+    "generationConfig": config,
+RuntimeError: Gemini returned HTTP 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains an invalid argument.",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+
+2026-12-07 09:48:32,996 INFO Tracking thread started
+2026-12-07 09:48:33,046 INFO Dashboard running at http://localhost:8765
+2026-12-07 09:48:53,077 INFO Generated 3 tweet drafts
+2026-12-07 09:50:53,743 INFO Tracking thread stopped
+2026-12-07 09:51:03,715 INFO Tracking thread started
+2026-12-07 09:51:03,845 INFO Dashboard running at http://localhost:8765
+2026-12-07 09:51:13,083 INFO Generated 3 tweet drafts
+2026-12-07 09:51:37,854 INFO Generated 3 tweet drafts
+2026-12-07 09:54:49,728 INFO Tracking thread stopped
+2026-12-07 09:57:09,881 INFO Tracking thread started
+2026-12-07 09:57:10,150 INFO Dashboard running at http://localhost:8765
+2026-12-07 09:59:24,368 INFO Generated 3 tweet drafts
+2026-12-07 10:01:28,015 INFO Tracking thread stopped
+2026-12-07 10:01:36,974 INFO Tracking thread started
+2026-12-07 10:01:37,070 INFO Dashboard running at http://localhost:8765
+2026-12-07 10:01:46,537 INFO Generated 3 tweet drafts
+2026-12-07 10:02:18,090 INFO Tracking thread stopped
+2026-12-07 10:41:23,345 INFO Tracking thread started
+2026-12-07 10:41:23,431 INFO Dashboard running at http://localhost:8765
+2026-12-07 10:42:06,641 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 194, in generate_today
+    summary = work_summary(date)
+  File "tweets.py", line 44, in work_summary
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<8 lines>...
+        (date, MIN_SECONDS, MAX_ITEMS),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).fetchall()
+    ^
+sqlite3.OperationalError: no such table: activity_log
+2026-12-07 10:42:10,214 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 194, in generate_today
+    summary = work_summary(date)
+  File "tweets.py", line 44, in work_summary
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<8 lines>...
+        (date, MIN_SECONDS, MAX_ITEMS),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).fetchall()
+    ^
+sqlite3.OperationalError: no such table: activity_log
+2026-12-07 10:42:12,129 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 194, in generate_today
+    summary = work_summary(date)
+  File "tweets.py", line 44, in work_summary
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<8 lines>...
+        (date, MIN_SECONDS, MAX_ITEMS),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).fetchall()
+    ^
+sqlite3.OperationalError: no such table: activity_log
+2026-12-07 10:42:38,616 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 194, in generate_today
+    summary = work_summary(date)
+  File "tweets.py", line 44, in work_summary
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<8 lines>...
+        (date, MIN_SECONDS, MAX_ITEMS),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).fetchall()
+    ^
+sqlite3.OperationalError: no such table: activity_log
+2026-12-07 10:43:43,501 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 194, in generate_today
+    summary = work_summary(date)
+  File "tweets.py", line 44, in work_summary
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<8 lines>...
+        (date, MIN_SECONDS, MAX_ITEMS),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).fetchall()
+    ^
+sqlite3.OperationalError: no such table: activity_log
+2026-12-07 10:47:36,024 INFO Tracking thread stopped
+2026-12-07 10:53:05,535 INFO Tracking thread started
+2026-12-07 10:53:05,590 INFO Dashboard running at http://localhost:8765
+2026-12-07 10:53:25,799 INFO Generated 3 tweet drafts
+2026-12-07 10:56:13,601 INFO Tracking thread stopped
+2026-12-07 10:56:27,411 INFO Tracking thread started
+2026-12-07 10:56:27,441 INFO Dashboard running at http://localhost:8765
+2026-12-07 10:56:53,864 INFO Generated 3 tweet drafts
+2026-12-07 11:25:04,540 INFO Generated 3 tweet drafts
+2026-12-07 16:04:51,621 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:05:06,196 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:05:14,632 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:05:17,184 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:05:24,688 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:05:31,216 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:05:39,753 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:06:10,128 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:09:25,435 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:10:23,432 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:10:34,154 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:11:51,210 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:13:55,845 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:13:59,103 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:14:00,895 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:15:50,002 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:15:53,005 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:15:54,803 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:15:57,108 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:16:33,409 INFO Tracking thread started
+2026-12-07 16:16:33,446 INFO Dashboard running at http://localhost:8765
+2026-12-07 16:16:40,988 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:16:43,384 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:22:09,393 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:22:12,988 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:22:18,989 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:22:21,085 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:22:22,828 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:22:24,502 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:22:25,978 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:32:43,084 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:34:30,167 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:37:53,760 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:40:06,703 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:40:10,058 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:40:12,722 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:50:03,071 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:50:24,507 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:50:29,788 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:51:04,307 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 16:52:32,292 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 17:59:53,322 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:00:11,320 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:01:16,338 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:01:28,218 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:11:04,312 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:12:29,067 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:23:04,682 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:24:43,524 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:28:41,705 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:28:48,291 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:30:45,203 INFO Tracking thread stopped
+2026-12-07 18:32:08,916 INFO Tracking thread started
+2026-12-07 18:32:09,027 INFO Dashboard running at http://localhost:8765
+2026-12-07 18:32:28,375 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:32:50,704 INFO Tracking thread started
+2026-12-07 18:32:50,784 INFO Dashboard running at http://localhost:8765
+2026-12-07 18:33:11,674 INFO Tracking thread stopped
+2026-12-07 18:33:26,672 INFO Tracking thread started
+2026-12-07 18:33:26,693 INFO Dashboard running at http://localhost:8765
+2026-12-07 18:35:46,596 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:39:31,563 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "urllib\request.py", line 1319, in do_open
+  File "http\client.py", line 1338, in request
+  File "http\client.py", line 1384, in _send_request
+  File "http\client.py", line 1333, in endheaders
+  File "http\client.py", line 1093, in _send_output
+  File "http\client.py", line 1037, in send
+  File "http\client.py", line 1472, in connect
+  File "http\client.py", line 1003, in connect
+  File "socket.py", line 840, in create_connection
+  File "socket.py", line 977, in getaddrinfo
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 489, in open
+  File "urllib\request.py", line 506, in _open
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 1367, in https_open
+  File "urllib\request.py", line 1322, in do_open
+urllib.error.URLError: <urlopen error [Errno 11001] getaddrinfo failed>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 142, in _ask
+    raise RuntimeError(f"Couldn't reach Gemini: {e.reason}")
+RuntimeError: Couldn't reach Gemini: [Errno 11001] getaddrinfo failed
+2026-12-07 18:39:39,522 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:40:01,581 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:47:01,514 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:47:08,441 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:53:16,635 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:59:09,798 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 18:59:20,744 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 19:18:36,834 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 19:34:48,945 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 19:44:12,419 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 19:44:58,383 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 19:51:39,934 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 19:57:57,585 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "urllib\request.py", line 1319, in do_open
+  File "http\client.py", line 1338, in request
+  File "http\client.py", line 1384, in _send_request
+  File "http\client.py", line 1333, in endheaders
+  File "http\client.py", line 1093, in _send_output
+  File "http\client.py", line 1037, in send
+  File "http\client.py", line 1472, in connect
+  File "http\client.py", line 1003, in connect
+  File "socket.py", line 840, in create_connection
+  File "socket.py", line 977, in getaddrinfo
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 489, in open
+  File "urllib\request.py", line 506, in _open
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 1367, in https_open
+  File "urllib\request.py", line 1322, in do_open
+urllib.error.URLError: <urlopen error [Errno 11001] getaddrinfo failed>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 142, in _ask
+    raise RuntimeError(f"Couldn't reach Gemini: {e.reason}")
+RuntimeError: Couldn't reach Gemini: [Errno 11001] getaddrinfo failed
+2026-12-07 19:58:06,727 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 19:59:13,728 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 20:06:11,573 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 20:18:22,705 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 20:23:03,005 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 20:30:16,574 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 21:15:36,061 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-07 21:15:49,388 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-08 01:28:18,082 INFO Generated 0 tweet drafts
+2026-12-08 06:38:22,856 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-08 06:38:30,266 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-08 07:43:26,617 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-08 07:43:33,718 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-08 07:43:41,582 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-08 07:43:59,996 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    result["tweets"] = parse_tweets(ask_gemini(summary, api_key))
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 113, in ask_gemini
+    return _ask(summary, api_key, config)
+  File "tweets.py", line 140, in _ask
+    raise RuntimeError(msg)
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-08 08:04:13,123 INFO Tracking thread stopped
+2026-12-08 09:47:44,867 INFO Tracking thread started
+2026-12-08 09:47:44,956 INFO Dashboard running at http://localhost:8765
+2026-12-08 09:49:27,594 INFO Generated 3 tweet drafts
+2026-12-08 09:51:23,745 INFO Generated 3 tweet drafts
+2026-12-08 10:29:47,317 INFO Tracking thread stopped
+2026-12-08 10:30:09,434 INFO Tracking thread started
+2026-12-08 10:30:09,521 INFO Dashboard running at http://localhost:8765
+2026-12-08 10:30:30,175 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 135, in ask_llm
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 405: Method Not Allowed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 216, in generate_today
+    result["tweets"] = parse_tweets(ask_llm(summary, api_key))
+                                    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 139, in ask_llm
+    raise RuntimeError(f"LLM API returned HTTP {e.code}: {detail}")
+RuntimeError: LLM API returned HTTP 405: 
+2026-12-08 10:32:34,894 INFO Tracking thread stopped
+2026-12-08 10:32:44,066 INFO Tracking thread started
+2026-12-08 10:32:44,133 INFO Dashboard running at http://localhost:8765
+2026-12-08 10:32:50,175 ERROR Dashboard request failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1323, in do_GET
+    self._json(200, query_sites(days))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1282, in _json
+    self._send(status, "application/json", json.dumps(obj).encode("utf-8"))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1279, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+2026-12-08 10:32:50,217 ERROR Dashboard request failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1309, in do_GET
+    self._json(200, query_summary(days))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1282, in _json
+    self._send(status, "application/json", json.dumps(obj).encode("utf-8"))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1279, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+2026-12-08 10:32:50,225 ERROR Dashboard request failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1316, in do_GET
+    self._json(200, query_weekly(weeks))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1282, in _json
+    self._send(status, "application/json", json.dumps(obj).encode("utf-8"))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1279, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+2026-12-08 10:32:55,670 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 140, in ask_llm
+    data = _send_request(payload, api_key)
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 117, in _send_request
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 405: Method Not Allowed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 230, in generate_today
+    result["tweets"] = parse_tweets(ask_llm(summary, api_key))
+                                    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 153, in ask_llm
+    raise RuntimeError(f"LLM API returned HTTP {e.code}: {detail}")
+RuntimeError: LLM API returned HTTP 405: 
+2026-12-08 10:33:05,757 INFO Tracking thread stopped
+2026-12-08 10:33:28,026 INFO Tracking thread started
+2026-12-08 10:33:28,090 INFO Dashboard running at http://localhost:8765
+2026-12-08 10:33:48,507 INFO Tracking thread stopped
+2026-12-08 10:33:59,650 INFO Tracking thread started
+2026-12-08 10:33:59,708 INFO Dashboard running at http://localhost:8765
+2026-12-08 10:34:13,234 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 140, in ask_llm
+    data = _send_request(payload, api_key)
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 117, in _send_request
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 405: Method Not Allowed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 230, in generate_today
+    result["tweets"] = parse_tweets(ask_llm(summary, api_key))
+                                    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 153, in ask_llm
+    raise RuntimeError(f"LLM API returned HTTP {e.code}: {detail}")
+RuntimeError: LLM API returned HTTP 405: 
+2026-12-08 10:36:06,755 INFO Tracking thread stopped
+2026-12-08 10:36:17,998 INFO Tracking thread started
+2026-12-08 10:36:18,144 INFO Dashboard running at http://localhost:8765
+2026-12-08 10:36:34,150 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 228, in generate_today
+    result["tweets"] = parse_tweets(ask_llm(summary, api_key))
+                       ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 167, in parse_tweets
+    text = raw.strip()
+           ^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'strip'
+2026-12-08 10:37:35,135 INFO Tracking thread stopped
+2026-12-08 10:37:44,743 INFO Tracking thread started
+2026-12-08 10:37:44,800 INFO Dashboard running at http://localhost:8765
+2026-12-08 10:37:55,764 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 139, in ask_llm
+    data = _send_request(payload, api_key)
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 116, in _send_request
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 405: Method Not Allowed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 235, in generate_today
+    result["tweets"] = parse_tweets(ask_llm(summary, api_key))
+                                    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 151, in ask_llm
+    raise RuntimeError(f"LLM API returned HTTP {e.code}: {detail}")
+RuntimeError: LLM API returned HTTP 405: 
+2026-12-08 10:38:01,915 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 139, in ask_llm
+    data = _send_request(payload, api_key)
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 116, in _send_request
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 405: Method Not Allowed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 235, in generate_today
+    result["tweets"] = parse_tweets(ask_llm(summary, api_key))
+                                    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 151, in ask_llm
+    raise RuntimeError(f"LLM API returned HTTP {e.code}: {detail}")
+RuntimeError: LLM API returned HTTP 405: 
+2026-12-08 10:38:55,037 INFO Tracking thread stopped
+2026-12-08 10:39:03,251 INFO Tracking thread started
+2026-12-08 10:39:03,463 INFO Dashboard running at http://localhost:8765
+2026-12-08 10:40:34,172 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 236, in generate_today
+    result["tweets"] = parse_tweets(ask_llm(summary, api_key))
+                                    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 164, in ask_llm
+    raise RuntimeError("LLM API returned empty content (a reasoning model may have run out of tokens). Try running again.")
+RuntimeError: LLM API returned empty content (a reasoning model may have run out of tokens). Try running again.
+2026-12-08 10:41:04,142 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 236, in generate_today
+    result["tweets"] = parse_tweets(ask_llm(summary, api_key))
+                                    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 164, in ask_llm
+    raise RuntimeError("LLM API returned empty content (a reasoning model may have run out of tokens). Try running again.")
+RuntimeError: LLM API returned empty content (a reasoning model may have run out of tokens). Try running again.
+2026-12-08 10:41:40,129 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "C:\Users\USER\Desktop\projects\productivity\prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 236, in generate_today
+    result["tweets"] = parse_tweets(ask_llm(summary, api_key))
+                                    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\projects\productivity\tweets.py", line 164, in ask_llm
+    raise RuntimeError("LLM API returned empty content (a reasoning model may have run out of tokens). Try running again.")
+RuntimeError: LLM API returned empty content (a reasoning model may have run out of tokens). Try running again.
+2026-12-08 10:42:47,126 INFO Tracking thread stopped
+2026-12-08 10:43:12,707 INFO Tracking thread started
+2026-12-08 10:43:12,800 INFO Dashboard running at http://localhost:8765
+2026-12-08 10:43:29,414 INFO Generated 3 tweet drafts
+2026-12-08 10:47:34,973 INFO Tracking thread stopped
+2026-12-08 10:48:14,256 INFO Tracking thread started
+2026-12-08 10:48:14,323 INFO Dashboard running at http://localhost:8765
+2026-12-08 10:58:43,152 INFO Tracking thread stopped
+2026-12-08 11:01:49,228 INFO Tracking thread started
+2026-12-08 11:01:49,297 INFO Dashboard running at http://localhost:8765
+2026-12-08 11:01:57,088 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    "model": model_name,
+     ^^^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+    def save(result):
+    
+  File "tweets.py", line 113, in ask_gemini
+    req = urllib.request.Request(
+               ^^^^^^^^^^^^^^^^^^
+  File "tweets.py", line 140, in _ask
+    "role": "user",
+    ^^^^^^^^^^^
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-08 11:02:06,873 INFO Generated 3 tweet drafts
+2026-12-08 11:08:27,759 ERROR Tweet generation failed
+Traceback (most recent call last):
+  File "tweets.py", line 133, in _ask
+    - Each tweet MUST be 260 characters or fewer (including spaces and hashtags).
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "urllib\request.py", line 189, in urlopen
+  File "urllib\request.py", line 495, in open
+  File "urllib\request.py", line 604, in http_response
+  File "urllib\request.py", line 533, in error
+  File "urllib\request.py", line 466, in _call_chain
+  File "urllib\request.py", line 613, in http_error_default
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "prod.pyw", line 1370, in do_POST
+    result = generate_tweets()
+  File "prod.pyw", line 272, in generate_tweets
+    return tweets_mod.generate_today()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "tweets.py", line 211, in generate_today
+  File "tweets.py", line 113, in ask_gemini
+    lines = []
+    
+  File "tweets.py", line 140, in _ask
+RuntimeError: Gemini returned HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-08 11:13:52,050 INFO Tracking thread stopped
+2026-12-08 11:14:02,335 INFO Tracking thread started
+2026-12-08 11:14:02,414 INFO Dashboard running at http://localhost:8765
+2026-12-08 11:14:22,544 INFO Generated 3 tweet drafts
+2026-12-08 11:14:45,564 ERROR An error occurred in the main loop
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\projects\productivity\.venv\Lib\site-packages\pystray\_win32.py", line 147, in _mainloop
+    r = win32.GetMessage(lpmsg, None, 0, 0)
+KeyboardInterrupt
+2026-12-08 11:18:17,800 INFO Tracking thread started
+2026-12-08 11:18:17,890 INFO Dashboard running at http://localhost:8765
+2026-12-08 11:18:40,606 INFO Generated 3 tweet drafts
+2026-12-08 11:26:50,376 INFO Tracking thread stopped
+2026-12-08 12:05:46,826 INFO Tracking thread started
+2026-12-08 12:05:46,886 INFO Dashboard running at http://localhost:8765
+2026-12-08 12:06:08,068 INFO Generated 3 tweet drafts
+2026-12-08 12:15:44,079 INFO Tracking thread stopped
+2026-12-08 12:19:21,555 INFO Tracking thread started
+2026-12-08 12:19:22,126 INFO Dashboard running at http://localhost:8765
+2026-12-08 12:19:40,593 INFO Generated 3 tweet drafts
+2026-12-08 12:19:58,354 INFO Tracking thread stopped
+2026-12-08 12:20:15,254 INFO Tracking thread started
+2026-12-08 12:20:15,415 INFO Dashboard running at http://localhost:8765
